@@ -165,6 +165,20 @@
   ],
   "blogs": [
     {
+      "id": "72002",
+      "authorId": "000",
+      "title": "ひなのにパワーを",
+      "date": "2026.11.29 22:31",
+      "summary": "みなさんゆめでおあいして以来ですねども、ポカです。ひなくり2026がいよいよはじまりました神戸公演もありがとうございました〜12月にはいったらますますクリスマスのふんいきでてくるねきょうはみんなにおねげーだひなのにパワーをわけてくれええみん...",
+      "images": [
+        "/images/blogs/poka/2026-11-29/72002_0.jpg",
+        "/images/blogs/poka/2026-11-29/72002_1.jpg",
+        "/images/blogs/poka/2026-11-29/72002_2.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72002?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/poka/2026-11-29/72002_thumb.jpg"
+    },
+    {
       "id": "72000",
       "authorId": "40",
       "title": "あなたに想いを届けられたかな｢蔵盛妃那乃｣",
