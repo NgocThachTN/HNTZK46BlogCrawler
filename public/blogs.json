@@ -165,6 +165,37 @@
   ],
   "blogs": [
     {
+      "id": "72062",
+      "authorId": "12",
+      "title": "タータンチェック",
+      "date": "2026.12.6 17:11",
+      "summary": "金村ブログ更新のお時間ですよ〜🔔*゜こんにちは！日向坂46 金村美玖です🍁12月に突入しましたが、いかがお過ごしですか？まずは告知をひとつ！ 本日18:30から放送のテレビ東京「世界中のカメラが捉えた衝撃的瞬間TOP50」に出演させてい...",
+      "images": [
+        "/images/blogs/kanemura.miku/2026-12-06/72062_0.jpg",
+        "/images/blogs/kanemura.miku/2026-12-06/72062_1.jpg",
+        "/images/blogs/kanemura.miku/2026-12-06/72062_2.jpg",
+        "/images/blogs/kanemura.miku/2026-12-06/72062_3.jpg",
+        "/images/blogs/kanemura.miku/2026-12-06/72062_4.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72062?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/kanemura.miku/2026-12-06/72062_thumb.jpg"
+    },
+    {
+      "id": "72061",
+      "authorId": "22",
+      "title": "週末プレゼント",
+      "date": "2026.12.6 15:41",
+      "summary": "皆さんこんにちは東京都出身 23歳 髙橋未来虹です載せそびれていたサンタさん🎅🏻TBS『王様のブランチ』午後の部 「語りたいほどマンガ好き」のコーナーに出演させていただきました！観てくださった皆さん、ありがとうございました。漫画愛がお仕...",
+      "images": [
+        "/images/blogs/takahashi.mikuni/2026-12-06/72061_0.jpg",
+        "/images/blogs/takahashi.mikuni/2026-12-06/72061_1.jpg",
+        "/images/blogs/takahashi.mikuni/2026-12-06/72061_2.jpg",
+        "/images/blogs/takahashi.mikuni/2026-12-06/72061_3.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72061?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/takahashi.mikuni/2026-12-06/72061_thumb.jpg"
+    },
+    {
       "id": "72060",
       "authorId": "23",
       "title": "はい、機内食ガチ勢トラベラーです。",
