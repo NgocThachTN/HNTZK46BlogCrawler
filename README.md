@@ -10,7 +10,7 @@ This calendar displays the total crawled blog posts across all members over the 
 
 ### 2026 Contribution Calendar
 
-This grid displays the total crawled blog posts across all members during the year 2026 (Total: 1725 posts):
+This grid displays the total crawled blog posts across all members during the year 2026 (Total: 1727 posts):
 
 ![Hinatazaka46 Blog Contributions 2026](public/images/contributions/2026.svg)
 
@@ -77,9 +77,9 @@ Click on any year below to view the activity heatmap archive for that year:
 ## Member Statistics and Activity
 
 - Total active members: 27
-- Total archived blog posts: 7786
-- Total optimized images: 38236
-- Database last updated: 12/11/2026, 11:57:07 (Indochina Time)
+- Total archived blog posts: 7788
+- Total optimized images: 38251
+- Database last updated: 12/12/2026, 05:36:35 (Indochina Time)
 
 ### Member Progress Dashboard
 
@@ -106,9 +106,9 @@ Click on any year below to view the activity heatmap archive for that year:
 | 19 | 平尾 帆夏 | [hirao.honoka](public/images/contributions/hirao.honoka/2026.svg) | <img src="public/images/sparklines/hirao.honoka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 234 | 2022.11.1 12:11 | 2026.12.4 17:34 |
 | 20 | 平岡 海月 | [hiraoka.mitsuki](public/images/contributions/hiraoka.mitsuki/2026.svg) | <img src="public/images/sparklines/hiraoka.mitsuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 117 | 2022.11.2 12:00 | 2026.11.28 21:17 |
 | 21 | 藤嶌 果歩 | [fujishima.kaho](public/images/contributions/fujishima.kaho/2026.svg) | <img src="public/images/sparklines/fujishima.kaho.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 307 | 2022.11.3 12:00 | 2026.12.8 15:43 |
-| 22 | 松尾 桜 | [matsuo.sakura](public/images/contributions/matsuo.sakura/2026.svg) | <img src="public/images/sparklines/matsuo.sakura.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 126 | 2025.4.16 20:53 | 2026.12.10 13:12 |
+| 22 | 松尾 桜 | [matsuo.sakura](public/images/contributions/matsuo.sakura/2026.svg) | <img src="public/images/sparklines/matsuo.sakura.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 127 | 2025.4.16 20:53 | 2026.12.11 16:16 |
 | 23 | 宮地 すみれ | [miyachi.sumire](public/images/contributions/miyachi.sumire/2026.svg) | <img src="public/images/sparklines/miyachi.sumire.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 223 | 2022.11.4 12:00 | 2026.12.10 12:58 |
-| 24 | 森本 茉莉 | [morimoto.marie](public/images/contributions/morimoto.marie/2026.svg) | <img src="public/images/sparklines/morimoto.marie.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 561 | 2020.4.7 12:30 | 2026.12.8 19:10 |
+| 24 | 森本 茉莉 | [morimoto.marie](public/images/contributions/morimoto.marie/2026.svg) | <img src="public/images/sparklines/morimoto.marie.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 562 | 2020.4.7 12:30 | 2026.12.11 16:05 |
 | 25 | 山下 葉留花 | [yamashita.haruka](public/images/contributions/yamashita.haruka/2026.svg) | <img src="public/images/sparklines/yamashita.haruka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 253 | 2022.11.5 12:00 | 2026.11.30 20:34 |
 | 26 | 渡辺 莉奈 | [watanabe.rina](public/images/contributions/watanabe.rina/2026.svg) | <img src="public/images/sparklines/watanabe.rina.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 170 | 2022.11.6 12:00 | 2026.12.9 12:13 |
 | 27 | ポカ | [poka](public/images/contributions/poka/2026.svg) | <img src="public/images/sparklines/poka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 423 | 2021.5.25 20:00 | 2026.12.7 22:22 |
@@ -464,7 +464,7 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>松尾 桜 (matsuo.sakura) - Year 2026 Activity Calendar (78 blog posts)</b></summary>
+  <summary><b>松尾 桜 (matsuo.sakura) - Year 2026 Activity Calendar (79 blog posts)</b></summary>
   <br/>
   <img src="public/images/contributions/matsuo.sakura/2026.svg" alt="松尾 桜 2026 Contributions" width="100%">
   <br/>
@@ -495,7 +495,7 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>森本 茉莉 (morimoto.marie) - Year 2026 Activity Calendar (42 blog posts)</b></summary>
+  <summary><b>森本 茉莉 (morimoto.marie) - Year 2026 Activity Calendar (43 blog posts)</b></summary>
   <br/>
   <img src="public/images/contributions/morimoto.marie/2026.svg" alt="森本 茉莉 2026 Contributions" width="100%">
   <br/>
