@@ -165,6 +165,37 @@
   ],
   "blogs": [
     {
+      "id": "72200",
+      "authorId": "45",
+      "title": "あわてんぼうサンタ！",
+      "date": "2026.12.19 21:14",
+      "summary": "にこちゃんスマイルで、みんな笑顔になぁーれ！こんばんは🌛日向坂46 五期生鶴崎仁香(つるさきにこ)です！今日は京都からこのブログを書いています🪄︎︎本日もよろしくお願いします！＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿本日は京都パルスプラザにて、...",
+      "images": [
+        "/images/blogs/tsurusaki.nika/2026-12-19/72200_0.jpg",
+        "/images/blogs/tsurusaki.nika/2026-12-19/72200_1.jpg",
+        "/images/blogs/tsurusaki.nika/2026-12-19/72200_2.jpg",
+        "/images/blogs/tsurusaki.nika/2026-12-19/72200_3.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72200?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/tsurusaki.nika/2026-12-19/72200_thumb.jpg"
+    },
+    {
+      "id": "72199",
+      "authorId": "39",
+      "title": "私からメリークリスマス",
+      "date": "2026.12.19 20:10",
+      "summary": "サンタクロース・イズ・カミング・トゥ・タウン！！！🎅🏻こんばんは日向坂46 五期生 埼玉県出身 19歳 片山紗希ですよろしくお願いします！本日は京都でのリアルミーグリでした❣️会いに来てくださった皆さん！ありがとうございました☺️♡皆さ...",
+      "images": [
+        "/images/blogs/katayama.saki/2026-12-19/72199_0.jpg",
+        "/images/blogs/katayama.saki/2026-12-19/72199_1.jpg",
+        "/images/blogs/katayama.saki/2026-12-19/72199_2.jpg",
+        "/images/blogs/katayama.saki/2026-12-19/72199_3.jpg",
+        "/images/blogs/katayama.saki/2026-12-19/72199_4.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72199?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/katayama.saki/2026-12-19/72199_thumb.jpg"
+    },
+    {
       "id": "72195",
       "authorId": "42",
       "title": "甘さ控えめで。",
