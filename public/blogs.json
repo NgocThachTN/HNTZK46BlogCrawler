@@ -165,6 +165,45 @@
   ],
   "blogs": [
     {
+      "id": "72317",
+      "authorId": "12",
+      "title": "#ひなくり2026　ありがとうございました！",
+      "date": "2026.12.26 15:42",
+      "summary": "金村ブログ更新のお時間ですよ〜🔔*゜こんにちは！日向坂46 金村美玖です🎅「ひなくり2026」3都市9公演無事完走いたしました！会場にお越しくださった皆様、配信でご覧になってくださった皆様、本当にありがとうございます。日向坂46は毎年秋...",
+      "images": [
+        "/images/blogs/kanemura.miku/2026-12-26/72317_0.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_1.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_2.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_3.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_4.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_5.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_6.jpg",
+        "/images/blogs/kanemura.miku/2026-12-26/72317_7.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72317?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/kanemura.miku/2026-12-26/72317_thumb.jpg"
+    },
+    {
+      "id": "72316",
+      "authorId": "30",
+      "title": "にーまるにーろく",
+      "date": "2026.12.26 15:23",
+      "summary": "ブログを開いてくださりありがとうございます！！竹内希来里です💫2026年も残りわずかな時間になってきたね。今出来ることは2027年に持ち込まなくていいように、今のうちにやっておこう✊🏻と頑張ってる最中だよ！！例えば…掃除とかね！！自分磨...",
+      "images": [
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_0.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_1.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_2.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_3.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_4.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_5.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_6.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_7.jpg",
+        "/images/blogs/takeuchi.kirari/2026-12-26/72316_8.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72316?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/takeuchi.kirari/2026-12-26/72316_thumb.jpg"
+    },
+    {
       "id": "72308",
       "authorId": "000",
       "title": "ぜんこくみんにつぐ",
