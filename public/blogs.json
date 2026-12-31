@@ -139,12 +139,6 @@
       "slug": "miyachi.sumire"
     },
     {
-      "id": "23",
-      "name": "森本 茉莉",
-      "avatar": "/images/members/23.jpg",
-      "slug": "morimoto.marie"
-    },
-    {
       "id": "35",
       "name": "山下 葉留花",
       "avatar": "/images/members/35.jpg",
@@ -157,6 +151,12 @@
       "slug": "watanabe.rina"
     },
     {
+      "id": "23",
+      "name": "森本 茉莉",
+      "avatar": "/images/members/23.jpg",
+      "slug": "morimoto.marie"
+    },
+    {
       "id": "000",
       "name": "ポカ",
       "avatar": "/images/members/000.jpg",
@@ -164,6 +164,49 @@
     }
   ],
   "blogs": [
+    {
+      "id": "72405",
+      "authorId": "39",
+      "title": "220回のありがとう🐴",
+      "date": "2026.12.31 16:02",
+      "summary": "こんにちは日向坂46 五期生 埼玉県出身 20歳 片山紗希ですよろしくお願いします！2026年たぶん220回目会いに来てくれてありがとう〜！読んでくれてありがとう〜！ちなみに今日は朝からまつ毛をキレイにしてもらって、新しい本を手に入れました...",
+      "images": [
+        "/images/blogs/katayama.saki/2026-12-31/72405_0.jpg",
+        "/images/blogs/katayama.saki/2026-12-31/72405_1.jpg",
+        "/images/blogs/katayama.saki/2026-12-31/72405_2.jpg",
+        "/images/blogs/katayama.saki/2026-12-31/72405_3.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72405?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/katayama.saki/2026-12-31/72405_thumb.jpg"
+    },
+    {
+      "id": "72395",
+      "authorId": "41",
+      "title": "今年に栞を挟んで",
+      "date": "2026.12.31 15:27",
+      "summary": "130どめまして13を逆にして31日大晦日ですね！2026年もう終わっちゃうよーはやいねそして今日はすみれさんのお誕生日！おめでたい日です☺️お誕生日おめでとうございます🎂！年越しには日向坂46は『CDTV ライブ！ライブ！年越し』に出演...",
+      "images": [
+        "/images/blogs/sakai.niina/2026-12-31/72395_0.jpg",
+        "/images/blogs/sakai.niina/2026-12-31/72395_1.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72395?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/sakai.niina/2026-12-31/72395_thumb.jpg"
+    },
+    {
+      "id": "72399",
+      "authorId": "38",
+      "title": "ねむらせないよ",
+      "date": "2026.12.31 14:46",
+      "summary": "んー、あくびなんかしないでよんー、眠くなったアピール？んー、ねえそんなに退屈なの？そんなあなたにこんにちは東京都出身19歳、大野愛実です！2026年ありがとうございました🐎【あとがき、を先に記すスタイル】本当は2026年総括ブログにしよう...",
+      "images": [
+        "/images/blogs/ono.manami/2026-12-31/72399_0.jpg",
+        "/images/blogs/ono.manami/2026-12-31/72399_1.jpg",
+        "/images/blogs/ono.manami/2026-12-31/72399_2.jpg",
+        "/images/blogs/ono.manami/2026-12-31/72399_3.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72399?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/ono.manami/2026-12-31/72399_thumb.jpg"
+    },
     {
       "id": "72389",
       "authorId": "000",
