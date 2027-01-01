@@ -10,7 +10,7 @@ This calendar displays the total crawled blog posts across all members over the 
 
 ### 2027 Contribution Calendar
 
-This grid displays the total crawled blog posts across all members during the year 2027 (Total: 1 posts):
+This grid displays the total crawled blog posts across all members during the year 2027 (Total: 7 posts):
 
 ![Hinatazaka46 Blog Contributions 2027](public/images/contributions/2027.svg)
 
@@ -83,25 +83,25 @@ Click on any year below to view the activity heatmap archive for that year:
 ## Member Statistics and Activity
 
 - Total active members: 27
-- Total archived blog posts: 7914
-- Total optimized images: 39052
-- Database last updated: 1/1/2027, 10:26:49 (Indochina Time)
+- Total archived blog posts: 7920
+- Total optimized images: 39078
+- Database last updated: 1/1/2027, 19:02:11 (Indochina Time)
 
 ### Member Progress Dashboard
 
 | No | Member Name | Romaji Slug | 30-Day Activity Sparkline | Total Posts | Oldest Post | Newest Post |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 石塚 瑶季 | [ishizuka.tamaki](public/images/contributions/ishizuka.tamaki/2026.svg) | <img src="public/images/sparklines/ishizuka.tamaki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 322 | 2022.10.26 12:00 | 2026.12.31 21:30 |
-| 2 | 大田 美月 | [ota.mitsuki](public/images/contributions/ota.mitsuki/2026.svg) | <img src="public/images/sparklines/ota.mitsuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 286 | 2025.4.14 18:05 | 2026.12.31 20:53 |
+| 2 | 大田 美月 | [ota.mitsuki](public/images/contributions/ota.mitsuki/2027.svg) | <img src="public/images/sparklines/ota.mitsuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 287 | 2025.4.14 18:05 | 2027.1.1 18:33 |
 | 3 | 大野 愛実 | [ono.manami](public/images/contributions/ono.manami/2027.svg) | <img src="public/images/sparklines/ono.manami.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 63 | 2025.4.8 18:00 | 2027.1.1 11:47 |
-| 4 | 片山 紗希 | [katayama.saki](public/images/contributions/katayama.saki/2026.svg) | <img src="public/images/sparklines/katayama.saki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 297 | 2025.4.13 15:12 | 2026.12.31 16:02 |
+| 4 | 片山 紗希 | [katayama.saki](public/images/contributions/katayama.saki/2027.svg) | <img src="public/images/sparklines/katayama.saki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 298 | 2025.4.13 15:12 | 2027.1.1 15:53 |
 | 5 | 金村 美玖 | [kanemura.miku](public/images/contributions/kanemura.miku/2026.svg) | <img src="public/images/sparklines/kanemura.miku.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 656 | 2017.12.1 18:00 | 2026.12.30 20:42 |
 | 6 | 上村 ひなの | [kamimura.hinano](public/images/contributions/kamimura.hinano/2026.svg) | <img src="public/images/sparklines/kamimura.hinano.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 991 | 2019.2.14 20:49 | 2026.12.31 21:27 |
 | 7 | 蔵盛 妃那乃 | [kuramori.hinano](public/images/contributions/kuramori.hinano/2026.svg) | <img src="public/images/sparklines/kuramori.hinano.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 152 | 2025.4.17 16:55 | 2026.12.31 18:52 |
 | 8 | 小坂 菜緒 | [kosaka.nao](public/images/contributions/kosaka.nao/2026.svg) | <img src="public/images/sparklines/kosaka.nao.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 205 | 2017.12.3 23:07 | 2026.12.31 20:19 |
 | 9 | 小西 夏菜実 | [konishi.nanami](public/images/contributions/konishi.nanami/2026.svg) | <img src="public/images/sparklines/konishi.nanami.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 225 | 2022.10.28 12:00 | 2026.12.31 21:23 |
-| 10 | 坂井 新奈 | [sakai.niina](public/images/contributions/sakai.niina/2026.svg) | <img src="public/images/sparklines/sakai.niina.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 131 | 2025.4.10 19:00 | 2026.12.31 15:27 |
-| 11 | 佐藤 優羽 | [sato.yuu](public/images/contributions/sato.yuu/2026.svg) | <img src="public/images/sparklines/sato.yuu.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 168 | 2025.4.11 20:22 | 2026.12.31 21:12 |
+| 10 | 坂井 新奈 | [sakai.niina](public/images/contributions/sakai.niina/2027.svg) | <img src="public/images/sparklines/sakai.niina.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 132 | 2025.4.10 19:00 | 2027.1.1 19:49 |
+| 11 | 佐藤 優羽 | [sato.yuu](public/images/contributions/sato.yuu/2027.svg) | <img src="public/images/sparklines/sato.yuu.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 169 | 2025.4.11 20:22 | 2027.1.1 19:29 |
 | 12 | 清水 理央 | [shimizu.rio](public/images/contributions/shimizu.rio/2026.svg) | <img src="public/images/sparklines/shimizu.rio.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 146 | 2022.10.29 12:00 | 2026.12.31 21:06 |
 | 13 | 下田 衣珠季 | [shimoda.izuki](public/images/contributions/shimoda.izuki/2026.svg) | <img src="public/images/sparklines/shimoda.izuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 94 | 2025.4.12 19:12 | 2026.12.30 19:38 |
 | 14 | 正源司 陽子 | [shogenji.yoko](public/images/contributions/shogenji.yoko/2026.svg) | <img src="public/images/sparklines/shogenji.yoko.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 141 | 2022.10.30 12:11 | 2026.12.31 21:33 |
@@ -111,8 +111,8 @@ Click on any year below to view the activity heatmap archive for that year:
 | 18 | 鶴崎 仁香 | [tsurusaki.nika](public/images/contributions/tsurusaki.nika/2026.svg) | <img src="public/images/sparklines/tsurusaki.nika.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 223 | 2025.4.9 18:00 | 2026.12.31 21:13 |
 | 19 | 平尾 帆夏 | [hirao.honoka](public/images/contributions/hirao.honoka/2026.svg) | <img src="public/images/sparklines/hirao.honoka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 236 | 2022.11.1 12:11 | 2026.12.31 18:02 |
 | 20 | 平岡 海月 | [hiraoka.mitsuki](public/images/contributions/hiraoka.mitsuki/2026.svg) | <img src="public/images/sparklines/hiraoka.mitsuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 118 | 2022.11.2 12:00 | 2026.12.28 19:05 |
-| 21 | 藤嶌 果歩 | [fujishima.kaho](public/images/contributions/fujishima.kaho/2026.svg) | <img src="public/images/sparklines/fujishima.kaho.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 311 | 2022.11.3 12:00 | 2026.12.31 21:00 |
-| 22 | 松尾 桜 | [matsuo.sakura](public/images/contributions/matsuo.sakura/2026.svg) | <img src="public/images/sparklines/matsuo.sakura.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 132 | 2025.4.16 20:53 | 2026.12.31 19:16 |
+| 21 | 藤嶌 果歩 | [fujishima.kaho](public/images/contributions/fujishima.kaho/2027.svg) | <img src="public/images/sparklines/fujishima.kaho.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 312 | 2022.11.3 12:00 | 2027.1.1 20:52 |
+| 22 | 松尾 桜 | [matsuo.sakura](public/images/contributions/matsuo.sakura/2027.svg) | <img src="public/images/sparklines/matsuo.sakura.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 133 | 2025.4.16 20:53 | 2027.1.1 19:10 |
 | 23 | 宮地 すみれ | [miyachi.sumire](public/images/contributions/miyachi.sumire/2026.svg) | <img src="public/images/sparklines/miyachi.sumire.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 223 | 2022.11.4 12:00 | 2026.12.10 12:58 |
 | 24 | 山下 葉留花 | [yamashita.haruka](public/images/contributions/yamashita.haruka/2026.svg) | <img src="public/images/sparklines/yamashita.haruka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 257 | 2022.11.5 12:00 | 2026.12.30 19:22 |
 | 25 | 渡辺 莉奈 | [watanabe.rina](public/images/contributions/watanabe.rina/2026.svg) | <img src="public/images/sparklines/watanabe.rina.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 172 | 2022.11.6 12:00 | 2026.12.31 18:43 |
@@ -142,14 +142,15 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>大田 美月 (ota.mitsuki) - Year 2026 Activity Calendar (204 blog posts)</b></summary>
+  <summary><b>大田 美月 (ota.mitsuki) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/ota.mitsuki/2026.svg" alt="大田 美月 2026 Contributions" width="100%">
+  <img src="public/images/contributions/ota.mitsuki/2027.svg" alt="大田 美月 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 大田 美月</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/ota.mitsuki/2026.svg">Year 2026 Activity Calendar (204 blog posts)</a></li>
       <li><a href="public/images/contributions/ota.mitsuki/2025.svg">Year 2025 Activity Calendar (82 blog posts)</a></li>
     </ul>
   </details>
@@ -171,14 +172,15 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>片山 紗希 (katayama.saki) - Year 2026 Activity Calendar (220 blog posts)</b></summary>
+  <summary><b>片山 紗希 (katayama.saki) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/katayama.saki/2026.svg" alt="片山 紗希 2026 Contributions" width="100%">
+  <img src="public/images/contributions/katayama.saki/2027.svg" alt="片山 紗希 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 片山 紗希</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/katayama.saki/2026.svg">Year 2026 Activity Calendar (220 blog posts)</a></li>
       <li><a href="public/images/contributions/katayama.saki/2025.svg">Year 2025 Activity Calendar (77 blog posts)</a></li>
     </ul>
   </details>
@@ -280,28 +282,30 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>坂井 新奈 (sakai.niina) - Year 2026 Activity Calendar (87 blog posts)</b></summary>
+  <summary><b>坂井 新奈 (sakai.niina) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/sakai.niina/2026.svg" alt="坂井 新奈 2026 Contributions" width="100%">
+  <img src="public/images/contributions/sakai.niina/2027.svg" alt="坂井 新奈 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 坂井 新奈</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/sakai.niina/2026.svg">Year 2026 Activity Calendar (87 blog posts)</a></li>
       <li><a href="public/images/contributions/sakai.niina/2025.svg">Year 2025 Activity Calendar (44 blog posts)</a></li>
     </ul>
   </details>
 </details>
 
 <details>
-  <summary><b>佐藤 優羽 (sato.yuu) - Year 2026 Activity Calendar (124 blog posts)</b></summary>
+  <summary><b>佐藤 優羽 (sato.yuu) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/sato.yuu/2026.svg" alt="佐藤 優羽 2026 Contributions" width="100%">
+  <img src="public/images/contributions/sato.yuu/2027.svg" alt="佐藤 優羽 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 佐藤 優羽</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/sato.yuu/2026.svg">Year 2026 Activity Calendar (124 blog posts)</a></li>
       <li><a href="public/images/contributions/sato.yuu/2025.svg">Year 2025 Activity Calendar (44 blog posts)</a></li>
     </ul>
   </details>
@@ -454,14 +458,15 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>藤嶌 果歩 (fujishima.kaho) - Year 2026 Activity Calendar (67 blog posts)</b></summary>
+  <summary><b>藤嶌 果歩 (fujishima.kaho) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/fujishima.kaho/2026.svg" alt="藤嶌 果歩 2026 Contributions" width="100%">
+  <img src="public/images/contributions/fujishima.kaho/2027.svg" alt="藤嶌 果歩 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 藤嶌 果歩</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/fujishima.kaho/2026.svg">Year 2026 Activity Calendar (67 blog posts)</a></li>
       <li><a href="public/images/contributions/fujishima.kaho/2025.svg">Year 2025 Activity Calendar (110 blog posts)</a></li>
       <li><a href="public/images/contributions/fujishima.kaho/2024.svg">Year 2024 Activity Calendar (82 blog posts)</a></li>
       <li><a href="public/images/contributions/fujishima.kaho/2023.svg">Year 2023 Activity Calendar (47 blog posts)</a></li>
@@ -471,14 +476,15 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>松尾 桜 (matsuo.sakura) - Year 2026 Activity Calendar (84 blog posts)</b></summary>
+  <summary><b>松尾 桜 (matsuo.sakura) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/matsuo.sakura/2026.svg" alt="松尾 桜 2026 Contributions" width="100%">
+  <img src="public/images/contributions/matsuo.sakura/2027.svg" alt="松尾 桜 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 松尾 桜</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/matsuo.sakura/2026.svg">Year 2026 Activity Calendar (84 blog posts)</a></li>
       <li><a href="public/images/contributions/matsuo.sakura/2025.svg">Year 2025 Activity Calendar (48 blog posts)</a></li>
     </ul>
   </details>
