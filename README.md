@@ -8,15 +8,21 @@ The archiving process runs periodically via GitHub Actions, establishing a persi
 
 This calendar displays the total crawled blog posts across all members over the past year (53 weeks):
 
-### 2026 Contribution Calendar
+### 2027 Contribution Calendar
 
-This grid displays the total crawled blog posts across all members during the year 2026 (Total: 1852 posts):
+This grid displays the total crawled blog posts across all members during the year 2027 (Total: 1 posts):
 
-![Hinatazaka46 Blog Contributions 2026](public/images/contributions/2026.svg)
+![Hinatazaka46 Blog Contributions 2027](public/images/contributions/2027.svg)
 
 ### Archive & Previous Years
 
 Click on any year below to view the activity heatmap archive for that year:
+
+<details>
+  <summary><b>Year 2026 Activity Calendar (1852 blog posts)</b></summary>
+  <br/>
+  <img src="public/images/contributions/2026.svg" alt="Hinatazaka46 Blog Contributions 2026" width="100%">
+</details>
 
 <details>
   <summary><b>Year 2025 Activity Calendar (1729 blog posts)</b></summary>
@@ -77,9 +83,9 @@ Click on any year below to view the activity heatmap archive for that year:
 ## Member Statistics and Activity
 
 - Total active members: 27
-- Total archived blog posts: 7913
-- Total optimized images: 39048
-- Database last updated: 1/1/2027, 05:25:07 (Indochina Time)
+- Total archived blog posts: 7914
+- Total optimized images: 39052
+- Database last updated: 1/1/2027, 10:26:49 (Indochina Time)
 
 ### Member Progress Dashboard
 
@@ -87,7 +93,7 @@ Click on any year below to view the activity heatmap archive for that year:
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 石塚 瑶季 | [ishizuka.tamaki](public/images/contributions/ishizuka.tamaki/2026.svg) | <img src="public/images/sparklines/ishizuka.tamaki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 322 | 2022.10.26 12:00 | 2026.12.31 21:30 |
 | 2 | 大田 美月 | [ota.mitsuki](public/images/contributions/ota.mitsuki/2026.svg) | <img src="public/images/sparklines/ota.mitsuki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 286 | 2025.4.14 18:05 | 2026.12.31 20:53 |
-| 3 | 大野 愛実 | [ono.manami](public/images/contributions/ono.manami/2026.svg) | <img src="public/images/sparklines/ono.manami.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 62 | 2025.4.8 18:00 | 2026.12.31 14:46 |
+| 3 | 大野 愛実 | [ono.manami](public/images/contributions/ono.manami/2027.svg) | <img src="public/images/sparklines/ono.manami.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 63 | 2025.4.8 18:00 | 2027.1.1 11:47 |
 | 4 | 片山 紗希 | [katayama.saki](public/images/contributions/katayama.saki/2026.svg) | <img src="public/images/sparklines/katayama.saki.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 297 | 2025.4.13 15:12 | 2026.12.31 16:02 |
 | 5 | 金村 美玖 | [kanemura.miku](public/images/contributions/kanemura.miku/2026.svg) | <img src="public/images/sparklines/kanemura.miku.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 656 | 2017.12.1 18:00 | 2026.12.30 20:42 |
 | 6 | 上村 ひなの | [kamimura.hinano](public/images/contributions/kamimura.hinano/2026.svg) | <img src="public/images/sparklines/kamimura.hinano.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 991 | 2019.2.14 20:49 | 2026.12.31 21:27 |
@@ -114,9 +120,9 @@ Click on any year below to view the activity heatmap archive for that year:
 | 27 | ポカ | [poka](public/images/contributions/poka/2026.svg) | <img src="public/images/sparklines/poka.svg" alt="Sparkline" height="9" style="vertical-align: middle;"> | 428 | 2021.5.25 20:00 | 2026.12.31 22:41 |
 
 
-### Member Contribution Heatmaps (2026)
+### Member Contribution Heatmaps (2027)
 
-Click on any member below to view their detailed blog contribution heatmap for the year 2026:
+Click on any member below to view their detailed blog contribution heatmap for the year 2027:
 
 <details>
   <summary><b>石塚 瑶季 (ishizuka.tamaki) - Year 2026 Activity Calendar (71 blog posts)</b></summary>
@@ -150,14 +156,15 @@ Click on any member below to view their detailed blog contribution heatmap for t
 </details>
 
 <details>
-  <summary><b>大野 愛実 (ono.manami) - Year 2026 Activity Calendar (31 blog posts)</b></summary>
+  <summary><b>大野 愛実 (ono.manami) - Year 2027 Activity Calendar (1 blog posts)</b></summary>
   <br/>
-  <img src="public/images/contributions/ono.manami/2026.svg" alt="大野 愛実 2026 Contributions" width="100%">
+  <img src="public/images/contributions/ono.manami/2027.svg" alt="大野 愛実 2027 Contributions" width="100%">
   <br/>
   <details>
     <summary><i>View Other Years Archive for 大野 愛実</i></summary>
     <br/>
     <ul>
+      <li><a href="public/images/contributions/ono.manami/2026.svg">Year 2026 Activity Calendar (31 blog posts)</a></li>
       <li><a href="public/images/contributions/ono.manami/2025.svg">Year 2025 Activity Calendar (31 blog posts)</a></li>
     </ul>
   </details>
