@@ -165,6 +165,36 @@
   ],
   "blogs": [
     {
+      "id": "72460",
+      "authorId": "45",
+      "title": "お日さまとともに。",
+      "date": "2027.1.1 21:17",
+      "summary": "にこちゃんスマイルで、みんな笑顔になぁーれ！皆さんこんばんは日向坂46 五期生鶴崎仁香(つるさきにこ)です🌛2027年最初のブログも、よろしくお願いします！♡今日は1月1日。新しい1年が始まりましたね~！🎍新年あけましておめでとうござい...",
+      "images": [
+        "/images/blogs/tsurusaki.nika/2027-01-01/72460_0.jpg",
+        "/images/blogs/tsurusaki.nika/2027-01-01/72460_1.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72460?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/tsurusaki.nika/2027-01-01/72460_thumb.jpg"
+    },
+    {
+      "id": "72458",
+      "authorId": "28",
+      "title": "あけましておめでとうございます！🐑",
+      "date": "2027.1.1 21:14",
+      "summary": "こんにちは！皆様、明けましておめでとうございます！清水理央です！2027年、一発目のブログですよ〜🐑🌅まずは、CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027ありがとうございました！🌟⋆꙳こうして年越しをおひさ...",
+      "images": [
+        "/images/blogs/shimizu.rio/2027-01-01/72458_0.jpg",
+        "/images/blogs/shimizu.rio/2027-01-01/72458_1.jpg",
+        "/images/blogs/shimizu.rio/2027-01-01/72458_2.jpg",
+        "/images/blogs/shimizu.rio/2027-01-01/72458_3.jpg",
+        "/images/blogs/shimizu.rio/2027-01-01/72458_4.jpg",
+        "/images/blogs/shimizu.rio/2027-01-01/72458_5.jpg"
+      ],
+      "detailUrl": "https://www.hinatazaka46.com/s/official/diary/detail/72458?ima=0000&cd=member",
+      "thumbnail": "/images/blogs/shimizu.rio/2027-01-01/72458_thumb.jpg"
+    },
+    {
       "id": "72457",
       "authorId": "33",
       "title": "ひつじさん",
